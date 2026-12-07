@@ -1,0 +1,9 @@
+# スクリーンショット・写真(個人の情報が写っているかもしれないので公開しない)
+gsnosyashinn/
+*.png
+*.jpg
+*.jpeg
+
+# 作業用のファイル(パソコンだけに残す)
+pomodoro-changes.diff
+old-v1/
